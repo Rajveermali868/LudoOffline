@@ -1,0 +1,6 @@
+html,body { height:100%; margin:0; font-family: Arial, sans-serif; background:#f2f2f2;}
+#game-container { width:100%; max-width:900px; margin:12px auto; }
+#ui { max-width:900px; margin: 6px auto; display:flex; gap:10px; align-items:center; justify-content:center; }
+#rollBtn { padding:10px 16px; border-radius:8px; border:1px solid #ccc; background:white; cursor:pointer; }
+#diceResult { min-width:40px; text-align:center; font-weight:bold; }
+#log { font-size:14px; color:#333; margin-left:8px; }
